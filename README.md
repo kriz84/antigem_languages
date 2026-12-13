@@ -339,7 +339,7 @@ Your editor can also check the file as you type: point it to
 
 ```
 languages/<code>/<id>.json     one translation ("pack"): ne/ne.json, pt-BR/pt-br.json, hi/hi-latn.json …
-en.json                        the app's English texts: every key a translation can have (synced from the app every day)
+en.json                        the app's English texts: every key a translation can have (maintained in this fork)
 index.json                     the list the app reads, rebuilt by a workflow: never edit it by hand
 schema/                        JSON Schema of a pack (editors use it to check your file as you type)
 tools/build_index.py           checks every pack and writes index.json and the table above
@@ -384,8 +384,11 @@ brings back older texts, waits for your review instead of being published automa
 
 - `.github/workflows/check.yml` checks every pull request with `main`'s own tools. Pull requests from anyone but
   the owner may only change `languages/`.
-- `.github/workflows/publish.yml` runs on every push to `main`, every day and by hand. It fetches the app's
-  current `en.json`, rebuilds `index.json` and this table, and commits them when they changed.
+- `.github/workflows/publish.yml` builds only `index.json` from the committed `en.json` and language packs.
+  It runs on relevant changes to `main`, daily and on manual request. To update the English source, copy
+  `app/src/main/assets/i18n/en.json` from the matching AntiGem Dev checkout. Run `python3 tools/build_index.py
+  --index-only` to reproduce the workflow locally. The full command without flags also updates the README
+  table and records creators of new packs.
 
 ## License
 

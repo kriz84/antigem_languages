@@ -6,6 +6,7 @@ Checks every language pack and writes index.json (the list the AntiGem app reads
     python3 tools/build_index.py --check    only check (exit code 1 when a pack has errors); used on pull requests
     python3 tools/build_index.py --check languages/ne/ne.json   check one file
     python3 tools/build_index.py --add-sources languages/ne/ne.json
+    python3 tools/build_index.py --index-only
         for a pack translated by hand from en.json: give every text without a hash in "sources" the hash of
         today's English (the app writes these itself), then check the file
 
@@ -25,7 +26,7 @@ LANGUAGES = os.path.join(ROOT, 'languages')
 ENGLISH = os.path.join(ROOT, 'en.json')
 INDEX = os.path.join(ROOT, 'index.json')
 README = os.path.join(ROOT, 'README.md')
-REPOSITORY = 'Santoshkurmi/antigem_languages'
+REPOSITORY = 'kriz84/antigem_languages'
 
 FORMAT = 'antigem-language'
 FORMAT_VERSIONS = (1, 2)
@@ -537,8 +538,9 @@ def main(argv):
         ('languages', packs),
     ])
     changed = write_if_changed(INDEX, json.dumps(index, ensure_ascii=False, indent=2) + '\n')
-    changed = record_creators(packs) or changed
-    if os.path.exists(README):
+    if '--index-only' not in argv:
+        changed = record_creators(packs) or changed
+    if '--index-only' not in argv and os.path.exists(README):
         text = open(README, encoding='utf-8').read()
         a, b = text.find(README_START), text.find(README_END)
         if a >= 0 and b > a:

@@ -1554,7 +1554,7 @@
     "droidspaces.installUbuntu": "Ubuntu 24.04 installieren",
     "droidspaces.checkFirst": "Prüfe die Geräteunterstützung, um hier Ubuntu einzurichten.",
     "droidspaces.notReady": "Ubuntu benötigt den bestehenden Projektordner und die aufgeführten Funktionen für Isolation, Netzwerk, Terminal und Besitzerzuordnung. Das Speicherabbild ist optional.",
-    "droidspaces.ubuntuSource": "Ubuntu 24.04 Minimal für ARM64 von Droidspaces herunterladen (71 MB). AntiGem prüft die fest hinterlegte SHA-256-Summe und richtet einen eigenen unprivilegierten Container mit systemd und NAT ein. Er bleibt bis zum ersten Start gestoppt.",
+    "droidspaces.ubuntuSource": "Ubuntu 24.04 Minimal für ARM64 von Droidspaces herunterladen (71 MB). AntiGem prüft die SHA-256-Summe und richtet einen eigenen Container mit systemd und NAT ein. Er bleibt bis zum ersten Start gestoppt. Standardmäßig nutzt er einen Benutzer-Namespace.",
     "droidspaces.shareHint": "Der Gast darf in deinem gesamten Ubuntu-Ordner ~/projects Dateien ändern und löschen. Beide Systeme sehen dieselben Dateien.",
     "droidspaces.guestPrivacy": "Das Konto ubuntu nutzt das lokale Terminal. SSH ist anfangs deaktiviert. AntiGem bindet /sdcard lesend ein, soweit Android es erlaubt.",
     "droidspaces.diskSize": "Speicher für den Gast",
@@ -1574,7 +1574,11 @@
     "droidspaces.writeVerified": "systemd läuft. Schreibzugriff auf den ursprünglichen Ordner ~/projects bestätigt.",
     "droidspaces.stop": "Container stoppen",
     "droidspaces.stopHint": "Dabei enden alle Sitzungen und Dienste im Container. Sichere vorher deine Arbeit.",
-    "droidspaces.stopping": "Container wird gestoppt …"
+    "droidspaces.stopping": "Container wird gestoppt …",
+    "droidspaces.privilegedOption": "Privilegierter Container ohne Benutzer-Namespace",
+    "droidspaces.privilegedWarning": "Root im Gast hat die Root-Identität von Android. Die Isolation ist schwächer. Installiere nur ein vertrauenswürdiges Abbild. Diese Auswahl gilt für den neuen Gast und kann im Betrieb nicht geändert werden.",
+    "droidspaces.confirmPrivileged": "Privilegiert installieren",
+    "droidspaces.noMapping": "Benutzer-Namespaces oder Besitzerzuordnung fehlen. Die Standardinstallation ist gesperrt. AntiGem wechselt nie automatisch in den privilegierten Modus."
   },
   "sources": {
     "common.ok": "9dc",
@@ -3109,7 +3113,7 @@
     "droidspaces.installUbuntu": "22db395c",
     "droidspaces.checkFirst": "47cac9aa",
     "droidspaces.notReady": "dfbccb17",
-    "droidspaces.ubuntuSource": "42c1387e",
+    "droidspaces.ubuntuSource": "a7357ce7",
     "droidspaces.shareHint": "75e9dd29",
     "droidspaces.guestPrivacy": "61739f00",
     "droidspaces.diskSize": "e097e413",
@@ -3129,6 +3133,10 @@
     "droidspaces.writeVerified": "3a93a3f9",
     "droidspaces.stop": "390baa03",
     "droidspaces.stopHint": "10b7263f",
-    "droidspaces.stopping": "97cbbad1"
+    "droidspaces.stopping": "97cbbad1",
+    "droidspaces.privilegedOption": "c6a4bb49",
+    "droidspaces.privilegedWarning": "5601ce1b",
+    "droidspaces.confirmPrivileged": "6fc5cf98",
+    "droidspaces.noMapping": "5cf1c082"
   }
 }

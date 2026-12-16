@@ -105,10 +105,10 @@
       "outdated": 0,
       "total": 11918,
       "path": "languages/de/de.json",
-      "commit": "87b7ebfa31acca82b5c7df01d28096410bee4195",
+      "commit": "e42ec1e803ba34958045f0b8846fda62c1b4eac8",
       "updated": "2026-12-16",
-      "size": 193449,
-      "sha256": "e0e23369f0326dc882bac80bd771cc66be6bc9a1e058fb3ddaf828996915ca5d"
+      "size": 193512,
+      "sha256": "c2e0fa67c73a85db26ffc8df3c82d233934005631e1998a143e9601807f80466"
     },
     {
       "id": "hi",

@@ -1589,7 +1589,16 @@
     "androiddev.tools.guestMissing": "Richte die Droidspaces-Engine ein oder aktualisiere sie, um Ubuntu 24.04 zu prüfen.",
     "androiddev.tools.sdkMissing": "In diesem Container wurde kein verwaltetes Android-SDK gefunden.",
     "androiddev.tools.projectUnavailable": "Das IDE-Projekt konnte nicht gelesen werden. Die Ergebnisse der Shell sind weiterhin verfügbar.",
-    "codex.settings.cliDestination": "Installation und Updates"
+    "codex.settings.cliDestination": "Installation und Updates",
+    "droidspaces.newShell": "Neue Droidspaces-Shell",
+    "droidspaces.cardHint": "Linux-Container verwalten und eine Shell öffnen. IDE und Agenten bleiben in der bisherigen Umgebung.",
+    "droidspaces.manage": "Verwalten",
+    "droidspaces.manageEngine": "Engine und Einrichtung",
+    "droidspaces.sudoSetup": "sudo für ubuntu einrichten",
+    "droidspaces.sudoExplain": "Du setzt oder ersetzt das Passwort für ubuntu in diesem Container und gibst dem Konto dort Administratorrechte. Wähle ein eigenes Passwort. Wer das Passwort kennt und Zugriff auf das Konto hat, kann im Gast Befehle als root ausführen.",
+    "droidspaces.sudoPrompt": "Warte auf die Eingabeaufforderung und gib das neue Passwort zweimal ein. Die Eingabe bleibt unsichtbar.",
+    "droidspaces.sudoReady": "Einrichtung abgeschlossen. Öffne eine neue Droidspaces-Shell und gib sudo apt update ein.",
+    "droidspaces.sudoFailed": "Einrichtung nicht abgeschlossen. Prüfe vor einem neuen Versuch die Terminalausgabe."
   },
   "sources": {
     "common.ok": "9dc",
@@ -3159,6 +3168,15 @@
     "androiddev.tools.guestMissing": "2695afd",
     "androiddev.tools.sdkMissing": "21a39600",
     "androiddev.tools.projectUnavailable": "3c94dcbf",
-    "codex.settings.cliDestination": "5f4c67a8"
+    "codex.settings.cliDestination": "5f4c67a8",
+    "droidspaces.newShell": "86cb3639",
+    "droidspaces.cardHint": "32984bfc",
+    "droidspaces.manage": "88ef8985",
+    "droidspaces.manageEngine": "6a0dc2b6",
+    "droidspaces.sudoSetup": "9487d6ca",
+    "droidspaces.sudoExplain": "78e0f058",
+    "droidspaces.sudoPrompt": "a98ec29d",
+    "droidspaces.sudoReady": "8db6eee3",
+    "droidspaces.sudoFailed": "12b879e"
   }
 }

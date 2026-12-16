@@ -1488,7 +1488,9 @@
     "quick.aliasDirectLabel": "Direkt",
     "quick.aliasExample": "Öffne einen neuen Bash-Tab und gib {example} für die Suche ein. In anderen Shells das Kürzel ins Suchfeld des Blitzmenüs eingeben.",
     "quick.aliasCustom": "Für eine benannte Kategorie zum Beispiel {example} eingeben.",
-    "quick.aliasImport": "Importierte Aliase öffnen die Vorschau. Aktiviere die direkte Ausführung einzeln für vertrauenswürdige Befehle."
+    "quick.aliasImport": "Importierte Aliase öffnen die Vorschau. Aktiviere die direkte Ausführung einzeln für vertrauenswürdige Befehle.",
+    "quick.aliasSkipPrompt": "{alias} in neuen Bash-Tabs ohne Bestätigung ausführen",
+    "quick.aliasSaved": "Für neue Bash-Tabs gespeichert. Dieser Tab behält die bisherige Einstellung."
   },
   "sources": {
     "common.ok": "9dc",
@@ -2957,6 +2959,8 @@
     "quick.aliasDirectLabel": "7a068809",
     "quick.aliasExample": "776f544d",
     "quick.aliasCustom": "930dc254",
-    "quick.aliasImport": "20818442"
+    "quick.aliasImport": "20818442",
+    "quick.aliasSkipPrompt": "cf81375",
+    "quick.aliasSaved": "41490eb0"
   }
 }

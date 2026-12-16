@@ -1461,7 +1461,19 @@
     "quick.hintDockerPs": "Dienste des aktuellen Compose-Projekts prüfen.",
     "quick.hintDockerCompose": "Dieser Docker-Engine bekannte Compose-Projekte auflisten.",
     "quick.hintDockerPorts": "Veröffentlichte Ports eines Containers anzeigen.",
-    "quick.hintDockerStatus": "Nur den Containerstatus ausgeben. Die Umgebungsvariablen bleiben verborgen."
+    "quick.hintDockerStatus": "Nur den Containerstatus ausgeben. Die Umgebungsvariablen bleiben verborgen.",
+    "quick.sortList": "Sortieren",
+    "quick.sortHint": "Ziehe am Griff oder tippe auf die Pfeile. Nur die angezeigten Einträge wechseln den Platz. Mit „Speichern“ übernimmst du die Reihenfolge.",
+    "quick.sortAscending": "A → Z",
+    "quick.sortDescending": "Z → A",
+    "quick.moveUp": "Nach oben",
+    "quick.moveDown": "Nach unten",
+    "quick.dragHandle": "Zum Verschieben ziehen",
+    "quick.rememberValue": "Wert fürs nächste Mal speichern",
+    "quick.replaceValue": "Gespeicherten Wert ersetzen",
+    "quick.saveHint": "Ohne Häkchen gilt der Wert einmalig. Mit Häkchen wird er beim Einfügen, Kopieren oder Ausführen gespeichert. Passwörter und Tokens bitte auslassen.",
+    "quick.slashHelp": "Probiere /git push oder /q Speicherplatz in einer neuen Bash-Sitzung oder hier. Du kannst nach Befehl, Name und Beschreibung suchen.",
+    "quick.slashCustom": "Für eigene Kategorien nutze /q @Name oder /q @Name: Suchbegriffe."
   },
   "sources": {
     "common.ok": "9dc",
@@ -2903,6 +2915,18 @@
     "quick.hintDockerPs": "e9036dd8",
     "quick.hintDockerCompose": "a8f81c3c",
     "quick.hintDockerPorts": "ef855095",
-    "quick.hintDockerStatus": "f601b9c6"
+    "quick.hintDockerStatus": "f601b9c6",
+    "quick.sortList": "2769be",
+    "quick.sortHint": "4ae3452c",
+    "quick.sortAscending": "4208ced",
+    "quick.sortDescending": "580d86d",
+    "quick.moveUp": "ad57052a",
+    "quick.moveDown": "b3a2b371",
+    "quick.dragHandle": "443c9b8a",
+    "quick.rememberValue": "ffaa3175",
+    "quick.replaceValue": "3fa67bdd",
+    "quick.saveHint": "56153df5",
+    "quick.slashHelp": "8c38a359",
+    "quick.slashCustom": "e79f7035"
   }
 }

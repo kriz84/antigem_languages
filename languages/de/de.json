@@ -1578,7 +1578,18 @@
     "droidspaces.privilegedOption": "Privilegierter Container ohne Benutzer-Namespace",
     "droidspaces.privilegedWarning": "Root im Gast hat die Root-Identität von Android. Die Isolation ist schwächer. Installiere nur ein vertrauenswürdiges Abbild. Diese Auswahl gilt für den neuen Gast und kann im Betrieb nicht geändert werden.",
     "droidspaces.confirmPrivileged": "Privilegiert installieren",
-    "droidspaces.noMapping": "Benutzer-Namespaces oder Besitzerzuordnung fehlen. Die Standardinstallation ist gesperrt. AntiGem wechselt nie automatisch in den privilegierten Modus."
+    "droidspaces.noMapping": "Benutzer-Namespaces oder Besitzerzuordnung fehlen. Die Standardinstallation ist gesperrt. AntiGem wechselt nie automatisch in den privilegierten Modus.",
+    "androiddev.tools.guest": "Droidspaces",
+    "androiddev.tools.guestReadOnly": "Nur zur Ansicht. IDE, Builds und Codex verwenden weiterhin",
+    "androiddev.tools.guestStopped": "Ubuntu 24.04 läuft nicht. Starte den Container in der Droidspaces-Engine und aktualisiere die Ansicht.",
+    "androiddev.tools.chrootStopped": "Das gewählte Ubuntu-Chroot ist gestoppt. Starte es und aktualisiere die Ansicht.",
+    "androiddev.tools.probeTimeout": "Die Umgebung hat innerhalb von 30 Sekunden nicht geantwortet. Aktualisiere die Ansicht für einen neuen Versuch.",
+    "androiddev.tools.probeIncomplete": "Die Shell hat die Prüfung nicht abgeschlossen. Prüfe die Anmeldeshell und aktualisiere die Ansicht.",
+    "androiddev.tools.probeChanged": "Die Umgebung oder das Konto hat sich geändert. Öffne den passenden Terminal-Tab erneut und aktualisiere die Ansicht.",
+    "androiddev.tools.guestMissing": "Richte die Droidspaces-Engine ein oder aktualisiere sie, um Ubuntu 24.04 zu prüfen.",
+    "androiddev.tools.sdkMissing": "In diesem Container wurde kein verwaltetes Android-SDK gefunden.",
+    "androiddev.tools.projectUnavailable": "Das IDE-Projekt konnte nicht gelesen werden. Die Ergebnisse der Shell sind weiterhin verfügbar.",
+    "codex.settings.cliDestination": "Installation und Updates"
   },
   "sources": {
     "common.ok": "9dc",
@@ -3137,6 +3148,17 @@
     "droidspaces.privilegedOption": "c6a4bb49",
     "droidspaces.privilegedWarning": "5601ce1b",
     "droidspaces.confirmPrivileged": "6fc5cf98",
-    "droidspaces.noMapping": "5cf1c082"
+    "droidspaces.noMapping": "5cf1c082",
+    "androiddev.tools.guest": "aeffb989",
+    "androiddev.tools.guestReadOnly": "b9f8d520",
+    "androiddev.tools.guestStopped": "7951aedf",
+    "androiddev.tools.chrootStopped": "551a168d",
+    "androiddev.tools.probeTimeout": "fcfe2285",
+    "androiddev.tools.probeIncomplete": "b7378311",
+    "androiddev.tools.probeChanged": "27ec242e",
+    "androiddev.tools.guestMissing": "2695afd",
+    "androiddev.tools.sdkMissing": "21a39600",
+    "androiddev.tools.projectUnavailable": "3c94dcbf",
+    "codex.settings.cliDestination": "5f4c67a8"
   }
 }

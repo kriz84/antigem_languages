@@ -1514,7 +1514,12 @@
     "droidspaces.open": "Tab öffnen",
     "droidspaces.opening": "Anmeldung wird geprüft …",
     "droidspaces.leaveRunning": "Beim Schließen des Tabs endet die Shell. Der Container läuft weiter.",
-    "droidspaces.preview": "In Droidspaces öffnen Kürzel die Vorschau. Befehle und gespeicherte Werte bleiben bis zum Einfügen in AntiGem."
+    "droidspaces.preview": "In Droidspaces öffnen Kürzel die Vorschau. Befehle und gespeicherte Werte bleiben bis zum Einfügen in AntiGem.",
+    "droidspaces.unprivileged": "Unprivilegierter Container",
+    "droidspaces.privilegedType": "Privilegierter Container",
+    "droidspaces.typeUnknown": "Containertyp nicht gemeldet",
+    "droidspaces.manage": "Droidspaces öffnen",
+    "droidspaces.appMissing": "Die Droidspaces-App ließ sich nicht öffnen."
   },
   "sources": {
     "common.ok": "9dc",
@@ -3009,6 +3014,11 @@
     "droidspaces.open": "e5aea0df",
     "droidspaces.opening": "a4019ec3",
     "droidspaces.leaveRunning": "fc5b7bbf",
-    "droidspaces.preview": "4af33cff"
+    "droidspaces.preview": "4af33cff",
+    "droidspaces.unprivileged": "f2a858ad",
+    "droidspaces.privilegedType": "ea4d1894",
+    "droidspaces.typeUnknown": "6ee5a0a7",
+    "droidspaces.manage": "2a03b0d3",
+    "droidspaces.appMissing": "d495bbfd"
   }
 }

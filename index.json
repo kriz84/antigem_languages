@@ -92,23 +92,33 @@
       "native_name": "Deutsch",
       "variant": "",
       "rtl": false,
-      "description": "Für AntiGem Dev mit Android-Entwicklung, IDE, Git, Schnellbefehlen und X11. Teilübersetzung mit englischen Rückfalltexten. Noch nicht von einem Menschen geprüft.",
+      "description": "Deutsche Teilübersetzung für AntiGem Canary mit Droidspaces, IDE, Build-Werkzeugen, Schnellbefehlen und Nachrichtenwarteschlange. Fehlende Texte erscheinen auf Englisch.",
       "authors": [
         {
           "name": "Codex",
           "role": "AI"
+        },
+        {
+          "name": "Viktor Olenberg",
+          "github": "Vitjao777",
+          "role": "Translation"
+        },
+        {
+          "name": "GitHub Copilot",
+          "github": "copilot",
+          "role": "AI"
         }
       ],
       "based_on": "",
-      "app_version": "2.0.9-beta.6",
-      "translated": 1577,
+      "app_version": "2.0.9",
+      "translated": 1640,
       "outdated": 0,
       "total": 12043,
       "path": "languages/de/de.json",
-      "commit": "1cd1e9bb2b4df66372b107416fc0b35d51e5321a",
+      "commit": "73fd28b2458032a07e4645d241209803ebea2ea7",
       "updated": "2026-12-16",
-      "size": 212055,
-      "sha256": "dc4180912ef4cb1d5b7ae619b55741206c788759e5125787f30ceaa61f22bf59"
+      "size": 219948,
+      "sha256": "7b00d788b8395905afa763193e28ae7baddaa2354286024490e8e9ccfd52e9d7"
     },
     {
       "id": "hi",

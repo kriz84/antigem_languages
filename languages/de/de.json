@@ -1473,7 +1473,22 @@
     "quick.replaceValue": "Gespeicherten Wert ersetzen",
     "quick.saveHint": "Ohne Häkchen gilt der Wert einmalig. Mit Häkchen wird er beim Einfügen, Kopieren oder Ausführen gespeichert. Passwörter und Tokens bitte auslassen.",
     "quick.slashHelp": "Probiere /git push oder /q Speicherplatz in einer neuen Bash-Sitzung oder hier. Du kannst nach Befehl, Name und Beschreibung suchen.",
-    "quick.slashCustom": "Für eigene Kategorien nutze /q @Name oder /q @Name: Suchbegriffe."
+    "quick.slashCustom": "Für eigene Kategorien nutze /q @Name oder /q @Name: Suchbegriffe.",
+    "quick.slashSearch": "Kürzel der globalen Suche",
+    "quick.slashCategory": "Kürzel der Kategorie",
+    "quick.commandAlias": "Befehlsalias (optional)",
+    "quick.aliasFormat": "1–32 Kleinbuchstaben, Ziffern, _ oder - verwenden. Mit einem Buchstaben beginnen. Zum Entfernen leer lassen.",
+    "quick.aliasInvalid": "Mit a–z beginnen, danach a–z, Ziffern, _ oder - verwenden (maximal 32 Zeichen). Systempfade sind reserviert.",
+    "quick.aliasTaken": "Dieses Kürzel ist bereits vergeben.",
+    "quick.aliasTabs": "Änderungen gelten sofort im Menü. Für geänderte Kürzel einen neuen Bash-Tab öffnen. Offene Tabs behalten ihre bisherigen Definitionen bis zum Schließen.",
+    "quick.aliasDirect": "Direkt in Bash ausführen",
+    "quick.aliasReview": "Enter öffnet die Befehlsvorschau. Importierte Aliase starten immer in diesem Modus.",
+    "quick.aliasLimited": "Befehle mit Ordnerbindung, Variablen oder mehreren Zeilen öffnen die Vorschau. Direkt ausführbar sind feste, globale Einzeiler.",
+    "quick.aliasWarning": "Wer den Alias eingibt und Enter drückt, führt den Befehl sofort in dieser Shell aus. Prüfe den Befehl vor dem Speichern.",
+    "quick.aliasDirectLabel": "Direkt",
+    "quick.aliasExample": "Öffne einen neuen Bash-Tab und gib {example} für die Suche ein. In anderen Shells das Kürzel ins Suchfeld des Blitzmenüs eingeben.",
+    "quick.aliasCustom": "Für eine benannte Kategorie zum Beispiel {example} eingeben.",
+    "quick.aliasImport": "Importierte Aliase öffnen die Vorschau. Aktiviere die direkte Ausführung einzeln für vertrauenswürdige Befehle."
   },
   "sources": {
     "common.ok": "9dc",
@@ -2927,6 +2942,21 @@
     "quick.replaceValue": "3fa67bdd",
     "quick.saveHint": "56153df5",
     "quick.slashHelp": "8c38a359",
-    "quick.slashCustom": "e79f7035"
+    "quick.slashCustom": "e79f7035",
+    "quick.slashSearch": "c6cf961",
+    "quick.slashCategory": "ee16fd08",
+    "quick.commandAlias": "d50aa1c6",
+    "quick.aliasFormat": "237121ab",
+    "quick.aliasInvalid": "c8c0a4a6",
+    "quick.aliasTaken": "5d49abd0",
+    "quick.aliasTabs": "27a0e54e",
+    "quick.aliasDirect": "63e2673a",
+    "quick.aliasReview": "204e7a5c",
+    "quick.aliasLimited": "44ab2d1",
+    "quick.aliasWarning": "38ec0803",
+    "quick.aliasDirectLabel": "7a068809",
+    "quick.aliasExample": "776f544d",
+    "quick.aliasCustom": "930dc254",
+    "quick.aliasImport": "20818442"
   }
 }

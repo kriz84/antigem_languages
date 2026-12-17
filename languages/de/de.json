@@ -1601,7 +1601,7 @@
     "androiddev.tools.projectUnavailable": "Das IDE-Projekt konnte nicht gelesen werden. Die Ergebnisse der Shell sind weiterhin verfügbar.",
     "codex.settings.cliDestination": "Installation und Updates",
     "droidspaces.newShell": "Neue Droidspaces-Shell",
-    "droidspaces.cardHint": "Linux-Container verwalten und eine Shell öffnen. IDE und Agenten bleiben in der bisherigen Umgebung.",
+    "droidspaces.cardHint": "Öffne einen Container zum Verwalten, für eine Shell oder zur Auswahl der Arbeitsumgebung. Beim Starten eines Containers bleibt deine Arbeitsumgebung erhalten.",
     "droidspaces.manage": "Verwalten",
     "droidspaces.manageEngine": "Engine und Einrichtung",
     "droidspaces.sudoSetup": "sudo-Passwort einrichten",
@@ -1736,7 +1736,18 @@
     "droidspaces.agentHint": "Wähle einen im Container installierten Befehl. Er nutzt die Anmeldung und den Verlauf des Gasts. Bestehende Chats bleiben geöffnet.",
     "droidspaces.manageWorkspace": "Arbeitsumgebung verwalten",
     "droidspaces.activeWorkspace": "Aktive Arbeitsumgebung",
-    "droidspaces.openSessions": "Offene Sitzungen"
+    "droidspaces.openSessions": "Offene Sitzungen",
+    "droidspaces.phoneDefault": "Lokaler Standard",
+    "droidspaces.workspaceSummary": "„Verwalten“ öffnet die Systemeinstellungen. Der lokale Standard legt fest, wo AntiGem arbeitet. Für ein einzelnes Fenster genügt „Neue Sitzung“.",
+    "droidspaces.disconnectForLocal": "Mit „Trennen“ kehrst du zum lokalen Standard zurück. Beide Systeme lassen sich weiterhin verwalten und in einzelnen Fenstern öffnen.",
+    "droidspaces.remoteDefault": "Ein Server oder PC ist ausgewählt. Wechsle unter „Wo Agenten laufen“ zu diesem Telefon, um den lokalen Standard zu ändern.",
+    "droidspaces.chooseChroot": "Als lokalen Standard festlegen",
+    "droidspaces.reviewChroot": "Zur Liste hinzufügen",
+    "droidspaces.changeWarning": "Speichere zuerst deine Arbeit. Der Wechsel beendet die bisherige lokale Bridge und öffnet AntiGem neu. Laufende Agenten und Terminalsitzungen können dabei enden.",
+    "droidspaces.shareWarning": "Vorhandene Container behalten ihren bisherigen Projektordner. Möglicherweise musst du zu diesem Ubuntu zurückwechseln, um sie wieder nutzen zu können.",
+    "droidspaces.saveBeforeChange": "Speichere oder schließe die geänderten Dateien in der IDE vor dem Wechsel.",
+    "droidspaces.changeFailed": "Wechsel fehlgeschlagen. Prüfe Installation, Konto und Bridge und wähle das System erneut.",
+    "droidspaces.changeAndReopen": "Wechseln und neu öffnen"
   },
   "sources": {
     "common.ok": "9dc",
@@ -3308,7 +3319,7 @@
     "androiddev.tools.projectUnavailable": "3c94dcbf",
     "codex.settings.cliDestination": "5f4c67a8",
     "droidspaces.newShell": "86cb3639",
-    "droidspaces.cardHint": "32984bfc",
+    "droidspaces.cardHint": "745d07fa",
     "droidspaces.manage": "88ef8985",
     "droidspaces.manageEngine": "6a0dc2b6",
     "droidspaces.sudoSetup": "97bb5a47",
@@ -3443,6 +3454,17 @@
     "droidspaces.agentHint": "faf0868b",
     "droidspaces.manageWorkspace": "f3ef37ba",
     "droidspaces.activeWorkspace": "4783441b",
-    "droidspaces.openSessions": "8a3e2d93"
+    "droidspaces.openSessions": "8a3e2d93",
+    "droidspaces.phoneDefault": "70e916f",
+    "droidspaces.workspaceSummary": "d740911c",
+    "droidspaces.disconnectForLocal": "f88145e5",
+    "droidspaces.remoteDefault": "7873cab8",
+    "droidspaces.chooseChroot": "4e05aa3f",
+    "droidspaces.reviewChroot": "59b0e3af",
+    "droidspaces.changeWarning": "de695721",
+    "droidspaces.shareWarning": "cbc34c36",
+    "droidspaces.saveBeforeChange": "a2d6096d",
+    "droidspaces.changeFailed": "8982902a",
+    "droidspaces.changeAndReopen": "6d1079b2"
   }
 }

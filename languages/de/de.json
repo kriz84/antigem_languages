@@ -1714,7 +1714,21 @@
     "droidspaces.sudoReview": "Richte zuerst sudo für dieses Konto ein. Gib das Passwort nur bei der sudo-Abfrage ein und prüfe die Rückfrage von APT.",
     "droidspaces.aptReady": "APT wurde erfolgreich abgeschlossen.",
     "droidspaces.aptFailed": "APT konnte nicht abschließen. Prüfe die Ausgabe und die sudo-Einrichtung für dieses Konto.",
-    "droidspaces.aptAbort": "Wenn du APT unterbrichst, können Pakete unvollständig installiert bleiben. Terminal trotzdem stoppen?"
+    "droidspaces.aptAbort": "Wenn du APT unterbrichst, können Pakete unvollständig installiert bleiben. Terminal trotzdem stoppen?",
+    "droidspaces.ideConnect": "IDE mit diesem Container verbinden",
+    "droidspaces.ideConnecting": "IDE wird verbunden …",
+    "droidspaces.ideHint": "Projektbaum, Editor und Git laufen unter diesem Linux-Konto. Die App prüft den Schreibzugriff mit einer temporären Datei. Chat, Agenten und Builds behalten ihre Umgebung.",
+    "droidspaces.ideConnected": "Verbunden. Öffne den IDE-Tab, um in diesem Container zu arbeiten.",
+    "droidspaces.ideBusy": "Die IDE ist einem anderen Container zugeordnet. Trenne dort zuerst die Verbindung.",
+    "droidspaces.ideOffline": "IDE getrennt. Deine offenen Änderungen sind noch da.",
+    "droidspaces.ideRetry": "Neu verbinden",
+    "droidspaces.ideRetryFailed": "Prüfe Container und Projektfreigabe. Nach einem Container-Neustart sichere offene Änderungen vor dem Öffnen einer neuen Sitzung.",
+    "droidspaces.ideDisconnect": "IDE trennen",
+    "droidspaces.ideCloseQuestion": "Zur bisherigen IDE zurückkehren? Nur diese IDE-Verbindung wird geschlossen. Der Container läuft weiter.",
+    "droidspaces.ideDiscard": "Ungespeicherte Gaständerungen gehen verloren. Speichere oder kopiere sie vor dem Trennen.",
+    "droidspaces.ideDiscardConfirm": "Änderungen verwerfen und trennen",
+    "droidspaces.ideDirectoryError": "Dieser Ordner konnte im gewählten Container nicht geöffnet werden.",
+    "droidspaces.ideTitle": "Gast-IDE"
   },
   "sources": {
     "common.ok": "9dc",
@@ -3399,6 +3413,20 @@
     "droidspaces.sudoReview": "ec7d9c5f",
     "droidspaces.aptReady": "221d34b4",
     "droidspaces.aptFailed": "370acbd8",
-    "droidspaces.aptAbort": "ee3ad449"
+    "droidspaces.aptAbort": "ee3ad449",
+    "droidspaces.ideConnect": "210686d8",
+    "droidspaces.ideConnecting": "abcdf324",
+    "droidspaces.ideHint": "2936382f",
+    "droidspaces.ideConnected": "e44a2b69",
+    "droidspaces.ideBusy": "56cdeccd",
+    "droidspaces.ideOffline": "2af64037",
+    "droidspaces.ideRetry": "b276bb37",
+    "droidspaces.ideRetryFailed": "d6e7c53e",
+    "droidspaces.ideDisconnect": "ae1e1d26",
+    "droidspaces.ideCloseQuestion": "f7b44bae",
+    "droidspaces.ideDiscard": "d0aaecda",
+    "droidspaces.ideDiscardConfirm": "4f87fb64",
+    "droidspaces.ideDirectoryError": "5ba80f82",
+    "droidspaces.ideTitle": "42694822"
   }
 }

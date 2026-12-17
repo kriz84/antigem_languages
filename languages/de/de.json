@@ -1671,7 +1671,10 @@
     "settings.dialog.terminalFontReset": "Zurücksetzen",
     "settings.dialog.terminalFontResetDone": "Terminalschriftart auf Standard zurückgesetzt",
     "settings.dialog.terminalFontUpdated": "Terminalschriftart aktualisiert",
-    "teams.picker.chooseSupportedAgent": "Wähle einen anderen Agenten aus, um mit einem Teammitglied zu chatten. Chats auf dem Gerät unterstützen Teams nicht."
+    "teams.picker.chooseSupportedAgent": "Wähle einen anderen Agenten aus, um mit einem Teammitglied zu chatten. Chats auf dem Gerät unterstützen Teams nicht.",
+    "droidspaces.bridgeCheck": "IDE-Bridge in diesem Container testen",
+    "droidspaces.bridgePassed": "Bridge hat im Projektordner geantwortet",
+    "droidspaces.bridgeHint": "Eine temporäre Kopie läuft als ausgewählter Benutzer. IDE und Agenten bleiben mit der bisherigen Umgebung verbunden."
   },
   "sources": {
     "common.ok": "9dc",
@@ -3313,6 +3316,9 @@
     "settings.dialog.terminalFontReset": "4b32d2f",
     "settings.dialog.terminalFontResetDone": "30ab223a",
     "settings.dialog.terminalFontUpdated": "aa2440ee",
-    "teams.picker.chooseSupportedAgent": "b14220ef"
+    "teams.picker.chooseSupportedAgent": "b14220ef",
+    "droidspaces.bridgeCheck": "48037687",
+    "droidspaces.bridgePassed": "8d29c21c",
+    "droidspaces.bridgeHint": "e5ac8584"
   }
 }

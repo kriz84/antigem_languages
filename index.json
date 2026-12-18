@@ -111,14 +111,14 @@
       ],
       "based_on": "",
       "app_version": "2.0.9",
-      "translated": 1799,
+      "translated": 1819,
       "outdated": 0,
       "total": 12202,
       "path": "languages/de/de.json",
-      "commit": "9b60050c06dcd87efbc597e344a7ad2d3695ac19",
+      "commit": "1822c18030a43f7a9197c66abd89b8a400e0ac8b",
       "updated": "2026-12-18",
-      "size": 241862,
-      "sha256": "c5337f9cf6daa4c8f8223f34fb8842c210d9b04af307cf28cb0b8ba472fff093"
+      "size": 244864,
+      "sha256": "d3a907aacf242ddf700729ad85834e9e3e9d92cd4e0b6b031f39978149ad725a"
     },
     {
       "id": "hi",

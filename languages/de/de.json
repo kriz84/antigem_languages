@@ -1793,7 +1793,7 @@
     "quick.codexChatTheme": "Farbschema für die Syntax wählen.",
     "quick.codexChatCompact": "Frühere Nachrichten zusammenfassen, um Kontext freizugeben.",
     "quick.codexChatRecap": "Kurzfassung des Chats abrufen.",
-    "quick.codexChatCopy": "In einen laufenden Codex-Chat kopieren oder dort über den Blitz im Terminal einfügen.",
+    "quick.codexChatCopy": "Letzte Antwort kopieren.",
     "quick.codexChatExport": "Diesen Gesprächsverlauf exportieren.",
     "quick.codexChatRename": "Chat zur leichteren Suche benennen.",
     "quick.codexChatResume": "Gespeicherten Chat fortsetzen.",
@@ -1817,7 +1817,9 @@
     "droidspaces.toolBase": "Ubuntu vorbereiten und APT aktualisieren",
     "droidspaces.toolExtras": "Optionale Werkzeuge. Flutter benötigt Java und die SDK-Kommandozeilenwerkzeuge. Für Release-Builds muss Flutter installiert sein.",
     "droidspaces.toolSwitch": "Das lokale System hat eigene Werkzeuge. Seine Einstellungen lassen Workspace und offene Terminals unverändert.",
-    "droidspaces.toolLocal": "Lokale Werkzeuge"
+    "droidspaces.toolLocal": "Lokale Werkzeuge",
+    "quick.codexChatCopyHint": "In einen laufenden Codex-Chat kopieren oder dort über den Blitz im Terminal einfügen.",
+    "droidspaces.toolEmpty": "In diesem Gast wurden noch keine verwalteten Build-Werkzeuge gefunden."
   },
   "sources": {
     "common.ok": "9dc",
@@ -3581,7 +3583,7 @@
     "quick.codexChatTheme": "1fc665e2",
     "quick.codexChatCompact": "34580b40",
     "quick.codexChatRecap": "8c3cf776",
-    "quick.codexChatCopy": "c3049351",
+    "quick.codexChatCopy": "2dc1d8fd",
     "quick.codexChatExport": "1f05a9d5",
     "quick.codexChatRename": "1a6b344a",
     "quick.codexChatResume": "75d29825",
@@ -3605,6 +3607,8 @@
     "droidspaces.toolBase": "b848d6b7",
     "droidspaces.toolExtras": "6686ebbc",
     "droidspaces.toolSwitch": "42607b7e",
-    "droidspaces.toolLocal": "60d8e8c6"
+    "droidspaces.toolLocal": "60d8e8c6",
+    "quick.codexChatCopyHint": "c3049351",
+    "droidspaces.toolEmpty": "6d4bf90a"
   }
 }

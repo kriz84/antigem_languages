@@ -4,7 +4,7 @@
   "repository": "kriz84/antigem_languages",
   "english": {
     "texts": 12202,
-    "sha256": "86e595d4b8966e26d86d70ccc03db2ba7999c4c75ca9a8369204f7de02ba2e85"
+    "sha256": "88ad26bc00eff97edd3ca604a28958c7f1fd4c427ecb008ff23f3356a5d16161"
   },
   "languages": [
     {
@@ -115,10 +115,10 @@
       "outdated": 0,
       "total": 12202,
       "path": "languages/de/de.json",
-      "commit": "fae08bbe4eaef63213361649dcfc3f86994e82a2",
+      "commit": "9b60050c06dcd87efbc597e344a7ad2d3695ac19",
       "updated": "2026-12-18",
-      "size": 241869,
-      "sha256": "5fd1b533d8a88c8511358f85a5f27f0cfd7cbab28171ceba59b9521d18e553ac"
+      "size": 241862,
+      "sha256": "c5337f9cf6daa4c8f8223f34fb8842c210d9b04af307cf28cb0b8ba472fff093"
     },
     {
       "id": "hi",

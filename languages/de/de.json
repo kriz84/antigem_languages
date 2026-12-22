@@ -2229,7 +2229,21 @@
     "droidspaces.archiveWritten": "Geschrieben",
     "droidspaces.archiveCleanup": "Export fehlgeschlagen. Prüfe, ob am Ziel eine unvollständige Datei liegt.",
     "droidspaces.archiveUnsupported": "Das Ziel muss einen unprivilegierten Gast, ein ext4-Abbild und das gewählte Linux-Profil unterstützen.",
-    "droidspaces.archiveMore": "Anderes Archiv auswählen"
+    "droidspaces.archiveMore": "Anderes Archiv auswählen",
+    "droidspaces.storageTitle": "Speicher und Sicherungen",
+    "droidspaces.storageChange": "Gastspeicher ändern",
+    "droidspaces.storageApply": "Kopieren und wechseln",
+    "droidspaces.storageHint": "Ändere die Größe des ext4-Abbilds oder wechsle zwischen Abbild und Verzeichnis.",
+    "droidspaces.storageKeep": "AntiGem behält das bisherige System samt Einstellungen und lokaler Sicherung für die Rückkehr. Gemeinsame Projekte bleiben am selben Ort. Plane Platz für beide Kopien und 512 MiB Reserve ein.",
+    "droidspaces.storageLimit": "Wähle eine andere Größe. In ein kleineres Abbild müssen alle Dateien und das Dateisystem passen.",
+    "droidspaces.storagePrivate": "Die Gruppe des zugeordneten Root-Benutzers erhält das Recht, die Engine-Ordner von AntiGem zu durchqueren. Sie darf diese Ordner weder auflisten noch ändern.",
+    "droidspaces.storageWorking": "AntiGem kopiert und prüft den Gast. Lass die App geöffnet.",
+    "droidspaces.storageChanged": "Speicher geändert. Starte und prüfe den Gast, bevor du die vorherige Kopie löschst.",
+    "droidspaces.storageFailed": "Auf dem Ziel oder dem Handy fehlt Platz. Das bisherige System bleibt ausgewählt. Prüfe vor dem nächsten Versuch, ob eine Arbeitskopie übrig ist.",
+    "droidspaces.storageBlocked": "Prüfe vor dem Speicherwechsel die Unterstützung für Loop, ext4 und Mount-Namespaces sowie die Gasteinstellungen.",
+    "droidspaces.storageSlot": "Es gibt noch eine Speicherkopie. Verwalte sie vor dem Typwechsel unter „Speicher und Sicherungen“.",
+    "droidspaces.storageTypeSlot": "Vom Typwechsel ist noch eine Kopie vorhanden. Verwalte sie vor dem Speicherwechsel unter „Containertyp“.",
+    "droidspaces.storageVerify": "Das Dateisystem oder seine Kopie hat die Prüfung nicht bestanden. Der aktuelle Gast bleibt ausgewählt."
   },
   "sources": {
     "common.ok": "9dc",
@@ -4429,6 +4443,20 @@
     "droidspaces.archiveWritten": "c2c4b8f7",
     "droidspaces.archiveCleanup": "3390eb98",
     "droidspaces.archiveUnsupported": "de980f9f",
-    "droidspaces.archiveMore": "f6a1a0bc"
+    "droidspaces.archiveMore": "f6a1a0bc",
+    "droidspaces.storageTitle": "5d9f6763",
+    "droidspaces.storageChange": "72c9fbe3",
+    "droidspaces.storageApply": "4d6bcb08",
+    "droidspaces.storageHint": "928d5250",
+    "droidspaces.storageKeep": "355dccc2",
+    "droidspaces.storageLimit": "b3693714",
+    "droidspaces.storagePrivate": "c1b61cfe",
+    "droidspaces.storageWorking": "b7a8cebe",
+    "droidspaces.storageChanged": "745cbbed",
+    "droidspaces.storageFailed": "7fc9578f",
+    "droidspaces.storageBlocked": "84d85df",
+    "droidspaces.storageSlot": "5e190761",
+    "droidspaces.storageTypeSlot": "90f05772",
+    "droidspaces.storageVerify": "37a654dd"
   }
 }

@@ -2187,9 +2187,9 @@
     "droidspaces.routerTitle": "OpenWrt · Router für Gäste",
     "droidspaces.routerRequirements": "OpenWrt benötigt einen unprivilegierten Container, ein Terminal, NAT und eine Netzwerkbrücke.",
     "droidspaces.routerIsolation": "Der Router läuft unprivilegiert ohne Ordnerfreigaben. Projekte, Android-Speicher und IDE-Arbeitsumgebung bleiben getrennt.",
-    "droidspaces.routerTopology": "Der Router nutzt Android-NAT über eth0. Der erste Client verbindet eth1. OpenWrt liefert DHCP und DNS über 192.168.41.1. Nur zugeordnete Gäste nutzen diesen Router.",
+    "droidspaces.routerTopology": "OpenWrt nutzt Android-NAT über eth0. Der erste Client verbindet das private LAN über eth1. Dort stellt OpenWrt DHCP und DNS bereit.",
     "droidspaces.routerServices": "SSH und die Weboberfläche sind anfangs ausgeschaltet. Du verwaltest OpenWrt lokal in der Konsole mit uci und opkg.",
-    "droidspaces.routerClients": "Verbundene Clients",
+    "droidspaces.routerClients": "Laufende Gäste mit diesem Gateway",
     "droidspaces.routerWan": "WAN · NAT über Android",
     "droidspaces.routerConsole": "OpenWrt-Konsole",
     "droidspaces.routerConsoleHint": "Root im unprivilegierten Router. Beim Schließen der Konsole läuft OpenWrt weiter.",
@@ -2200,7 +2200,7 @@
     "droidspaces.gatewayInstall": "Für den Gateway-Modus zuerst einen OpenWrt-Router aus dem Droidspaces-Katalog anlegen.",
     "droidspaces.gatewayBridge": "Für Gateway muss der Kernel Netzwerkbrücken unterstützen.",
     "droidspaces.routerOffline": "Starte zuerst den zugeordneten OpenWrt-Router und warte auf procd. Der Client bleibt gestoppt.",
-    "droidspaces.routerBusy": "Stoppe zuerst die verbundenen Clients. Die Liste findest du in den Containeroptionen des Routers.",
+    "droidspaces.routerBusy": "Stoppe zuerst alle laufenden Gäste, die diesen Router nutzen. Du findest sie in den Containeroptionen.",
     "droidspaces.gatewayPinned": "Stoppe den bisherigen OpenWrt-Router, bevor du den letzten Client trennst. So kann er die private Brücke entfernen."
   },
   "sources": {
@@ -4359,9 +4359,9 @@
     "droidspaces.routerTitle": "b3ff9b4f",
     "droidspaces.routerRequirements": "2f6f6a5d",
     "droidspaces.routerIsolation": "fc028da0",
-    "droidspaces.routerTopology": "ac7c3059",
+    "droidspaces.routerTopology": "c499a43f",
     "droidspaces.routerServices": "b4b84a4f",
-    "droidspaces.routerClients": "9a743bd1",
+    "droidspaces.routerClients": "60651094",
     "droidspaces.routerWan": "50bdfbd9",
     "droidspaces.routerConsole": "ba108c66",
     "droidspaces.routerConsoleHint": "beb6c5cf",
@@ -4372,7 +4372,7 @@
     "droidspaces.gatewayInstall": "7abd702a",
     "droidspaces.gatewayBridge": "713091c9",
     "droidspaces.routerOffline": "a1f44c15",
-    "droidspaces.routerBusy": "9ee24935",
+    "droidspaces.routerBusy": "8892e7a9",
     "droidspaces.gatewayPinned": "899aae0"
   }
 }

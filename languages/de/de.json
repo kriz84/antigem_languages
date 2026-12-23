@@ -2243,7 +2243,16 @@
     "droidspaces.storageBlocked": "Prüfe vor dem Speicherwechsel die Unterstützung für Loop, ext4 und Mount-Namespaces sowie die Gasteinstellungen.",
     "droidspaces.storageSlot": "Es gibt noch eine Speicherkopie. Verwalte sie vor dem Typwechsel unter „Speicher und Sicherungen“.",
     "droidspaces.storageTypeSlot": "Vom Typwechsel ist noch eine Kopie vorhanden. Verwalte sie vor dem Speicherwechsel unter „Containertyp“.",
-    "droidspaces.storageVerify": "Das Dateisystem oder seine Kopie hat die Prüfung nicht bestanden. Der aktuelle Gast bleibt ausgewählt."
+    "droidspaces.storageVerify": "Das Dateisystem oder seine Kopie hat die Prüfung nicht bestanden. Der aktuelle Gast bleibt ausgewählt.",
+    "droidspaces.stopRuns": "Builds und andere Run-Aufträge",
+    "droidspaces.stopAgents": "Mit einem Agenten gestartete Terminals",
+    "droidspaces.stopInstall": "Paket- und Werkzeuginstallationen",
+    "droidspaces.stopActions": "Dienstaktionen",
+    "droidspaces.stopOther": "AntiGem zeigt Sitzungen seit dem letzten App-Start. Im Gast können weitere Programme laufen.",
+    "droidspaces.stopCheck": "Ich möchte diese Sitzungen und Aufgaben beenden.",
+    "droidspaces.stopInstallHint": "Warte, bis die Installation fertig ist. Sonst können Pakete unvollständig bleiben.",
+    "droidspaces.stopServices": "Laufende systemd-Dienste anzeigen",
+    "droidspaces.stopServiceList": "Laufende systemd-Dienste"
   },
   "sources": {
     "common.ok": "9dc",
@@ -4457,6 +4466,15 @@
     "droidspaces.storageBlocked": "84d85df",
     "droidspaces.storageSlot": "5e190761",
     "droidspaces.storageTypeSlot": "90f05772",
-    "droidspaces.storageVerify": "37a654dd"
+    "droidspaces.storageVerify": "37a654dd",
+    "droidspaces.stopRuns": "d394a785",
+    "droidspaces.stopAgents": "fc96b1e",
+    "droidspaces.stopInstall": "cdfd9714",
+    "droidspaces.stopActions": "c0f8de72",
+    "droidspaces.stopOther": "14a0ac28",
+    "droidspaces.stopCheck": "8c984a9e",
+    "droidspaces.stopInstallHint": "f03d6c4a",
+    "droidspaces.stopServices": "683e7fed",
+    "droidspaces.stopServiceList": "7205086a"
   }
 }

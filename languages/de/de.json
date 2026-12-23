@@ -2262,7 +2262,14 @@
     "droidspaces.processSearch": "Programmname oder Gast-PID",
     "droidspaces.processEmpty": "Keine passenden Prozesse.",
     "droidspaces.processPartial": "Die Liste konnte nur teilweise gelesen werden. Einige Programme können fehlen.",
-    "droidspaces.processFallback": "Eingeschränkter Zugriff. Du siehst bis zu 100 Prozesse aus der Sicht des Linux-Kontos beim Öffnen der Containeroptionen."
+    "droidspaces.processFallback": "Eingeschränkter Zugriff. Du siehst bis zu 100 Prozesse aus der Sicht des Linux-Kontos beim Öffnen der Containeroptionen.",
+    "codex.plugins.catalogTooLarge": "Diese Plugin-Seite ist zu groß für den verfügbaren Speicher. Aktualisiere die IDE-Bridge und versuche es erneut.",
+    "codex.plugins.catalogBridge": "Aktualisiere oder starte die IDE-Bridge neu, um den Plugin-Katalog seitenweise zu laden. Lass laufende Aufgaben vorher zu Ende laufen.",
+    "codex.plugins.catalogTimeout": "Codex braucht zu lange zum Laden der Plugins. Prüfe die Verbindung und versuche es erneut.",
+    "codex.plugins.catalogInvalid": "Die Plugin-Liste von Codex ist unlesbar. Lade sie erneut oder aktualisiere Codex.",
+    "codex.plugins.previousPage": "Vorherige Seite",
+    "codex.plugins.nextPage": "Nächste Seite",
+    "codex.plugins.noMatches": "Keine passenden Plugins."
   },
   "sources": {
     "common.ok": "9dc",
@@ -4495,6 +4502,13 @@
     "droidspaces.processSearch": "9fe46ddf",
     "droidspaces.processEmpty": "ac2177b5",
     "droidspaces.processPartial": "ba42ab82",
-    "droidspaces.processFallback": "12d0b021"
+    "droidspaces.processFallback": "12d0b021",
+    "codex.plugins.catalogTooLarge": "2b8c0e15",
+    "codex.plugins.catalogBridge": "39e6670b",
+    "codex.plugins.catalogTimeout": "6a67e7ad",
+    "codex.plugins.catalogInvalid": "3bc211ce",
+    "codex.plugins.previousPage": "1c4409f8",
+    "codex.plugins.nextPage": "bc85c77c",
+    "codex.plugins.noMatches": "9dd4d4d2"
   }
 }

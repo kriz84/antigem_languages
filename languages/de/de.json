@@ -2252,7 +2252,17 @@
     "droidspaces.stopCheck": "Ich möchte diese Sitzungen und Aufgaben beenden.",
     "droidspaces.stopInstallHint": "Warte, bis die Installation fertig ist. Sonst können Pakete unvollständig bleiben.",
     "droidspaces.stopServices": "Laufende systemd-Dienste anzeigen",
-    "droidspaces.stopServiceList": "Laufende systemd-Dienste"
+    "droidspaces.stopServiceList": "Laufende systemd-Dienste",
+    "droidspaces.stopProcessScan": "Prüfe, welche Programme im Gast laufen …",
+    "droidspaces.stopProcessHint": "Die Momentaufnahme enthält auch Dienste und Programme ohne Terminal. Manche Prozesse gehören zu den oben genannten Sitzungen.",
+    "droidspaces.stopProcessPartial": "Die Prozessliste ist unvollständig. Beim Stopp enden auch Programme, die hier fehlen.",
+    "droidspaces.stopProcessFailed": "Der laufende Gast konnte nicht geprüft werden. Aktualisiere die Ansicht vor dem nächsten Versuch.",
+    "droidspaces.stopProcessChanged": "Der Gast oder seine laufenden Aufträge haben sich geändert. Es wurde nichts gestoppt. Prüfe die aktuelle Liste erneut.",
+    "droidspaces.stopConfirmAll": "Alle Programme und Sitzungen in diesem Gast beenden.",
+    "droidspaces.processSearch": "Programmname oder Gast-PID",
+    "droidspaces.processEmpty": "Keine passenden Prozesse.",
+    "droidspaces.processPartial": "Die Liste konnte nur teilweise gelesen werden. Einige Programme können fehlen.",
+    "droidspaces.processFallback": "Eingeschränkter Zugriff. Du siehst bis zu 100 Prozesse aus der Sicht des Linux-Kontos beim Öffnen der Containeroptionen."
   },
   "sources": {
     "common.ok": "9dc",
@@ -4475,6 +4485,16 @@
     "droidspaces.stopCheck": "8c984a9e",
     "droidspaces.stopInstallHint": "f03d6c4a",
     "droidspaces.stopServices": "683e7fed",
-    "droidspaces.stopServiceList": "7205086a"
+    "droidspaces.stopServiceList": "7205086a",
+    "droidspaces.stopProcessScan": "a1546942",
+    "droidspaces.stopProcessHint": "4352d2d0",
+    "droidspaces.stopProcessPartial": "a5de1224",
+    "droidspaces.stopProcessFailed": "933d94ca",
+    "droidspaces.stopProcessChanged": "937b949a",
+    "droidspaces.stopConfirmAll": "50f933ea",
+    "droidspaces.processSearch": "9fe46ddf",
+    "droidspaces.processEmpty": "ac2177b5",
+    "droidspaces.processPartial": "ba42ab82",
+    "droidspaces.processFallback": "12d0b021"
   }
 }
